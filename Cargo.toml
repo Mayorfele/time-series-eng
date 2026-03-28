@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "tsdb-core",
+    "tsdb-api",
+]
+resolver = "2"
