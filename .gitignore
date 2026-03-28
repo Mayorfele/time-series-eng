@@ -1,0 +1,7 @@
+/target
+tsdb-core/target
+tsdb-api/target
+tsdb-data/
+**/*.chunk
+**/*.wal
+criterion/
